@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fikstür | Turnuva Sistemi</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="index.html">Ana Sayfa</a></li>
+
+                <li><a href="puan-tablosu.html">Puan Tablosu</a></li>
+
+                <li><a href="fikstur.html" class="active">Fikstür</a></li>
+
+                <li><a href="takimlar.html">Takımlar</a></li>
+
+                <li><a href="istatistik.html">İstatistikler</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <main class="container">
+
+        <section class="card">
+
+            <h2 class="text-center">Turnuva Fikstürü</h2>
+
+            <div class="button-group">
+
+                <!-- ID'leri script.js ile eşitledik: generateBtn ve clearBtn -->
+<button id="generateBtn">Fikstür Oluştur</button>
+<button id="clearBtn">Fikstür Sil</button>
+            </div>
+
+            <p class="text-center small-text">Yeni fikstür oluşturmak mevcut tüm skorları sıfırlar.</p>
+
+        </section>
+
+
+
+        <div id="fixtureDisplay"></div>
+
+    </main>
+
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html> 

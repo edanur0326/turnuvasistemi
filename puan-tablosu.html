@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puan Tablosu | Turnuva Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="puan-tablosu.html" class="active">Puan Tablosu</a></li>
+                <li><a href="fikstur.html">Fikstür</a></li>
+                <li><a href="takimlar.html">Takımlar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Lig Sıralaması</h2>
+            <div class="table-responsive">
+                <table id="standingsTable" class="puan-tablosu">
+                    <thead>
+                        <tr>
+                            <th>Sıra</th>
+                            <th>Takım</th>
+                            <th onclick="sortTable(2)" class="sort-header">O ↕</th>
+                            <th onclick="sortTable(3)" class="sort-header">G ↕</th>
+                            <th onclick="sortTable(4)" class="sort-header">B ↕</th>
+                            <th onclick="sortTable(5)" class="sort-header">M ↕</th>
+                            <th onclick="sortTable(6)" class="sort-header">AG ↕</th>
+                            <th onclick="sortTable(7)" class="sort-header">YG ↕</th>
+                            <th onclick="sortTable(8)" class="sort-header">AV ↕</th>
+                            <th onclick="sortTable(9)" class="sort-header">Puan ↕</th>
+                        </tr>
+                    </thead>
+                    <tbody id="standingsBody">
+                        </tbody>
+                </table>
+            </div>
+            <div class="legend">
+                <p><span class="gold-box"></span> Şampiyon (1. Sıra)</p>
+                <p><span class="silver-box"></span> İlk 3 (Gümüş/Bronz Bölgesi)</p>
+                <p><span class="red-box"></span> Düşme Hattı (Son 2 Sıra)</p>
+            </div>
+        </section>
+    </main>
+
+
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>

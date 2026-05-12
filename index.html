@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Sayfa | Turnuva Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                <li><a href="puan-tablosu.html">Puan Tablosu</a></li>
+                <li><a href="fikstur.html">Fikstür</a></li>
+                <li><a href="takimlar.html">Takımlar</a></li>
+                <li><a href="istatistik.html">İstatistikler</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Üst Başlık Kartı -->
+        <section class="card header-card">
+            <h1>🏆 Turnuva Yönetimi</h1>
+            <p>Liginizi oluşturun, skorları girin ve lideri görün!</p>
+        </section>
+
+        <!-- Orta Üçlü Kart Alanı -->
+        <div class="menu-grid">
+            <a href="takimlar.html" class="team-card info-card">
+                <div class="team-avatar bg-accent">+</div>
+                <h3>Takım Yönetimi</h3>
+                <p>Yeni takımlar ekleyin veya düzenleyin.</p>
+            </a>
+
+            <a href="fikstur.html" class="team-card info-card">
+                <div class="team-avatar bg-success">📅</div>
+                <h3>Fikstür & Skor</h3>
+                <p>Maçları oluşturun ve skorları girin.</p>
+            </a>
+
+            <a href="puan-tablosu.html" class="team-card info-card">
+                <div class="team-avatar bg-gold">📊</div>
+                <h3>Puan Durumu</h3>
+                <p>Canlı puan tablosunu inceleyin.</p>
+            </a>
+        </div>
+
+        <!-- Alt Özet Kartı -->
+        <section class="card summary-card">
+            <h3>📈 Lig Özeti</h3>
+            <div id="summaryContent" class="summary-flex">
+                <p>Veriler yükleniyor...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

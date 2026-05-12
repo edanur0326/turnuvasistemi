@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takımlar | Turnuva Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="puan-tablosu.html">Puan Tablosu</a></li>
+                <li><a href="fikstur.html">Fikstür</a></li>
+                <li><a href="takimlar.html" class="active">Takımlar</a></li>
+                <li><a href="istatistik.html">İstatistikler</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Yeni Takım Ekle / Filtrele</h2>
+            <form id="teamForm" class="form-container">
+                <div class="input-group">
+                    <label for="teamName">Takım Adı</label>
+                    <input type="text" id="teamName" list="teamList" placeholder="Şehir seçince öneriler gelir..." required>
+                    <datalist id="teamList"></datalist>
+                </div>
+                <div class="input-group">
+                    <label for="teamCity">Şehir Seçiniz</label>
+                    <!-- Hem alttaki kartları hem de yukarıdaki takım önerilerini süzüyoruz -->
+                    <select id="teamCity" required onchange="renderTeams(this.value); fillTeamSuggestions(this.value);">
+                        <option value="">Tüm Şehirler / Şehir Seçiniz</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="teamColor">Ana Renk</label>
+                    <input type="color" id="teamColor" value="#3498db">
+                </div>
+                <div class="input-group">
+                    <label for="teamColor2">İkinci Renk</label>
+                    <input type="color" id="teamColor2" value="#2c3e50">
+                </div>
+                <button type="submit">Takım Ekle</button>
+            </form>
+        </section>
+
+        <div id="teamGrid" class="team-grid"></div>
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

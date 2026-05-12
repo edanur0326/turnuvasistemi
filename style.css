@@ -1,0 +1,111 @@
+/* --- Değişkenler --- */
+:root {
+    --primary: #2c3e50;
+    --accent: #3498db;
+    --success: #27ae60;
+    --danger: #e74c3c;
+    --gold: #f1c40f;
+    --silver: #bdc3c7;
+    --white: #ffffff;
+    --bg: #f4f7f6;
+}
+
+/* --- Genel Ayarlar --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: var(--bg); color: #333; line-height: 1.6; }
+
+/* --- Navigasyon --- */
+header { background: var(--primary); padding: 1rem 0; box-shadow: 0 2px 5px rgba(0,0,0,0.2); width: 100%; }
+nav ul { display: flex; justify-content: center; list-style: none; gap: 20px; }
+nav a { color: white; text-decoration: none; font-weight: bold; transition: 0.3s; }
+nav a:hover, nav a.active { color: var(--gold); }
+
+/* --- Layout (Ortalama Sihri) --- */
+.container { 
+    max-width: 1000px; 
+    margin: 40px auto; 
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* İçindeki her şeyi yatayda ortalar */
+}
+
+.card { 
+    background: var(--white); 
+    padding: 25px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    margin-bottom: 25px; 
+    width: 100%;
+    text-align: center;
+}
+
+/* --- Ana Sayfa Kart Düzeni --- */
+.menu-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 25px; 
+    width: 100%;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.info-card {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Takım Kartları & Görseller --- */
+.team-card { 
+    background: white; 
+    padding: 30px 20px; 
+    border-radius: 10px; 
+    text-align: center; 
+    transition: 0.3s; 
+    border-top: 8px solid var(--accent); 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.team-card:hover { transform: translateY(-5px); }
+
+.team-avatar { 
+    width: 70px; 
+    height: 70px; 
+    border-radius: 50%; 
+    margin: 0 auto 15px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white; 
+    font-weight: bold; 
+    font-size: 1.8rem; 
+}
+
+/* --- Tablo ve Puan Durumu --- */
+.puan-tablosu { width: 100%; border-collapse: collapse; margin-top: 10px; }
+.puan-tablosu th, .puan-tablosu td { padding: 12px; text-align: center; border-bottom: 1px solid #eee; }
+.puan-tablosu th { 
+    background-color: var(--primary); 
+    color: white; 
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none; 
+}
+
+/* --- Yardımcı Sınıflar --- */
+.summary-flex { 
+    display: flex; 
+    justify-content: center; 
+    gap: 50px; 
+    padding: 15px; 
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+
+.bg-accent { background-color: var(--accent) !important; }
+.bg-success { background-color: var(--success) !important; }
+.bg-gold { background-color: var(--gold) !important; }
